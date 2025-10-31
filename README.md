@@ -1,1 +1,1 @@
-# The-Great-XOR-algo
+# The-Great-XOR-algo For every bit position where x has a 0, there are 2^bit_position numbers less than x that produce a greater value when XORed with x. The function counts these possibilities by summing up powers of two for each zero bit in x.
